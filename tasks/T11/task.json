@@ -1,0 +1,15 @@
+{
+  "id": "T11",
+  "title": "Cache invalidation across dependencies",
+  "difficulty": "hard",
+  "smoke": false,
+  "prompt": "Fix Catalog: total(product,qty) must reflect price changes immediately and distinguish quantity; setPrice updates price. Unknown product throws Error; cached totals for unrelated products remain correct.",
+  "files": [
+    "src/main.ts"
+  ],
+  "criteria": [
+    "stale revision",
+    "quantity index",
+    "unrelated and missing"
+  ]
+}

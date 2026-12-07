@@ -1,0 +1,15 @@
+{
+  "id": "T05",
+  "title": "Migration planner idempotency",
+  "difficulty": "medium",
+  "smoke": false,
+  "prompt": "Fix pendingMigrations: return IDs of migrations not in applied, sorted by ascending numeric ID, no duplicates; reject unknown applied IDs with Error; do not mutate input. This is a pure migration planner, not a live database.",
+  "files": [
+    "src/main.ts"
+  ],
+  "criteria": [
+    "sort and dedupe",
+    "drift",
+    "already applied"
+  ]
+}

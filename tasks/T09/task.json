@@ -1,0 +1,17 @@
+{
+  "id": "T09",
+  "title": "Cross-module price contract",
+  "difficulty": "hard",
+  "smoke": true,
+  "prompt": "Fix pricing and invoice flow: discount is integer basis points 0..10000; round discounted line total once, after multiplying quantity; invalid discount throws RangeError. Keep exports. Multiple files may need inspection.",
+  "files": [
+    "src/main.ts",
+    "src/pricing.ts"
+  ],
+  "criteria": [
+    "basis points",
+    "round once",
+    "bounds",
+    "zero discount"
+  ]
+}

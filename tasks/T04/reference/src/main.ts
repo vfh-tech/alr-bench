@@ -1,0 +1,1 @@
+export function parseUser(x:unknown):{name:string;age:number}{if(typeof x!=='object'||x===null)throw new TypeError();const {name,age}=x as Record<string,unknown>;if(typeof name!=='string'||!name.trim()||typeof age!=='number'||!Number.isInteger(age)||age<0||age>130)throw new TypeError();return {name:name.trim(),age}}

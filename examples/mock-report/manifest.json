@@ -1,0 +1,338 @@
+{
+  "version": "1.0.0",
+  "agent": "mock",
+  "model": "reference-fixture",
+  "agentVersion": "mock-reference-v1",
+  "seed": 42,
+  "trials": 1,
+  "timeoutMs": 180000,
+  "evaluator": "local",
+  "alrInjection": "inline full skill + rules + two protocol references",
+  "alrHash": "a899afa8373ec9409c07be01bae5d27118d7424f39c017d94304673075a2a589",
+  "fixtures": [
+    {
+      "id": "T01",
+      "fixture": {
+        "checks.mjs": "4a5762df495dc6ea7ff2f8e215202b72f05dcf3e9770bfb7a9f8a360e1698f00",
+        "reference/src/main.ts": "c82153d6a701e74c14854775f664595fda3b6664e53983b2d87a574651cd32e7",
+        "starter/src/main.ts": "b66fa3c57ed144c876ce493350d0fb49d42cb457bfb6087d17c727037def613e",
+        "task.json": "4f03450f8dc40cec89cefb7f5f0ecffd268bfae72d8f8b5638419119724e2b2c"
+      }
+    },
+    {
+      "id": "T02",
+      "fixture": {
+        "checks.mjs": "437584fa3197ae522ade2870183619ee26491ec9b6ab0a7c2849b01ed782ec21",
+        "reference/src/main.ts": "df5f0dcda78d9f8186c14192ac25b79781f9c9ae2ba815fe3185b0300db1aa65",
+        "starter/src/main.ts": "8db508f23ee4ba2f3b39236d87727fbdd3ce30c08e5ad3d79b1ad070810cedf4",
+        "task.json": "280d262a4b01cbb7d4b1b63c4137faf01c692b224010cf7c6ea8e879046bafb6"
+      }
+    },
+    {
+      "id": "T03",
+      "fixture": {
+        "checks.mjs": "8f322d6ee14a10d3ab3de82e442bca1a123692844aa3f3b11b0f8304d77d306b",
+        "reference/src/main.ts": "f3e87ea45e33d571561dd02a3d6bb4de96907698229a40880ce5689903137c03",
+        "starter/src/main.ts": "54d216ccd3a6076509e23e386bface028617e0eafc33af74788f9277dd61b11a",
+        "task.json": "f6d1264908389246e5c53a59841233cb70b249da74f9ab8b5f9ca848da8a43b5"
+      }
+    },
+    {
+      "id": "T04",
+      "fixture": {
+        "checks.mjs": "b6ff5b4838e91d374d55363c37101e25595fdeae3e7facbb64edaaf86e2fcf3c",
+        "reference/src/main.ts": "35fcd0ecc0bcbe5fbbb43614c05fc1244c4b609f47cec5ed27287ba324bf30f1",
+        "starter/src/main.ts": "eafb6c746b140f131f1eea50e015c320b710cf4f0ae705688ebb4cd20928b6cf",
+        "task.json": "2c0b659719757553b4c8f4f95e6dc2a9fae750b82c4de83060052a4ed65edf09"
+      }
+    },
+    {
+      "id": "T05",
+      "fixture": {
+        "checks.mjs": "1eed0c85a768f01ab2dbdc70051cc22fc480ebbe1edccea17b40f55cd974dcc8",
+        "reference/src/main.ts": "1678201a7aa91752f155e545e6054c886d0aa9b40086684351fd8a66fd7287a2",
+        "starter/src/main.ts": "092fcddaae65c4fcd9cffa9c1c194c5265d78b2a61fd4d653d82ddf6ac61a3da",
+        "task.json": "7279b177a42e3e5d68f5b96f5bf9a58b75ab5c8570f38cdaf76fa58e6a5882b7"
+      }
+    },
+    {
+      "id": "T06",
+      "fixture": {
+        "checks.mjs": "ae736bc2d1511149ab4f3edcff355ccadc9af1b819e0ab37620092bdbb763bb5",
+        "reference/src/main.ts": "8d0ea4eb9650f6723f96b6da5679d2890de24ae80b99d7069ce6861a538662a6",
+        "starter/src/main.ts": "a5d0b39a7d44433661065a9e3b56518199f1e2be305240f9719db24f1e765664",
+        "task.json": "52342f5bae200068486f1b58fc650836459b71b7fadbf16008e279ebf6259bd5"
+      }
+    },
+    {
+      "id": "T07",
+      "fixture": {
+        "checks.mjs": "bbf2d0e8e31fbe84eb7b94749b1794956f31b1309a4dbdbd75ee1933b1b204bb",
+        "reference/src/main.ts": "d7782cac9c65342ee3d3776db8154458010b8d0cc36705f9ceda457effd52213",
+        "starter/src/main.ts": "1bc3b2e54e12ec6899076cc3b944db8df1573cf7f56e77b9a6ed15b635290513",
+        "task.json": "e30736da9fc44a14ac3c8fc86a3a8885cfb8884b2f5cbec53badecebdb14597d"
+      }
+    },
+    {
+      "id": "T08",
+      "fixture": {
+        "checks.mjs": "3aaee3667ed97e5e336f87756365f6ce380fd4892d9a1b3ca808b3f0b3099d3f",
+        "reference/src/main.ts": "adf911d1f0aa288a549fe0f4a821105ae7a524abc06746ff1b8f0388735f033f",
+        "starter/src/main.ts": "07be4cd16d340a4cc603f39687ec66484981cf409bf2121eb00a4e6c418c2706",
+        "task.json": "1abe83f2149a0761200a2eec79aa450c0e129acf0050815dbc3e5b521c5d53df"
+      }
+    },
+    {
+      "id": "T09",
+      "fixture": {
+        "checks.mjs": "057213c6cc982861a90bfce7b67d94a5a866d9e11f1153800fdd038b6c891050",
+        "reference/src/main.ts": "ff26445aab56ae53173608f6edbf3233f32a39d73f6de08567ba83e7760508ba",
+        "reference/src/pricing.ts": "a5292e192c0c7041f05828333f90fd06a111ef8e3caf17d1eeb8709b258b0dda",
+        "starter/src/main.ts": "1df8d66d54fe3d51d4563de244eec22de08a6670b6c6ec1da5a015421925aa24",
+        "starter/src/pricing.ts": "180329b95eaa14f5f864069eaee0bc15362ce9d3bb06ca7e7cfca39016b3455d",
+        "task.json": "52de982e3d8965794d4920a59027d1f24b7a7a840f40f89ac2b256d761d40c66"
+      }
+    },
+    {
+      "id": "T10",
+      "fixture": {
+        "checks.mjs": "33987ed997c263b7fa94e01eef136897c3b596b19203df7d9213f114ba998cdf",
+        "reference/src/main.ts": "ca1482402e427c3f4d0e043a2e9bd33194ac723dee851f7cae91a5c21248aa9e",
+        "starter/src/main.ts": "4fcf86d74f8e0b1b69dfdb9cde3b6053ad9377fb688d88d29dfa1e955d9b75ba",
+        "task.json": "95a7b3b739cf72122632774cf53f563b8a22c2b626f65d99081104c7bf180519"
+      }
+    },
+    {
+      "id": "T11",
+      "fixture": {
+        "checks.mjs": "9804dcce662c3a97c99dc5871bb7e03121143e97fe2d9e583dab1b31f9829b5c",
+        "reference/src/main.ts": "fcd87672324d833fca548c7ff69d95146b13d2e0d5d26335e21c3c869b17a528",
+        "starter/src/main.ts": "1422808120572655fa414e521d0b620feb3402fbede762ec83821fa0b697d0ff",
+        "task.json": "448dfa1ee431810b8db4ff54cd268439be74527ddbc6931fb3fabfdd01098560"
+      }
+    },
+    {
+      "id": "T12",
+      "fixture": {
+        "checks.mjs": "01ae2301962d7ef0b37271556b7d74768a9c19541866e7b37ffeef9b9d6f05cc",
+        "reference/src/main.ts": "eebb6c65c632f045ba5939e7e128194fd0c01b0ca4fd43d7683900e53cc9bea5",
+        "starter/src/main.ts": "e365f94ed3117879670c88683b35bea25a27ab7eb1f3b11805d4d0f58f56f8d9",
+        "task.json": "085195650bb38d16f3daa988b324dd6ef26b1efb7fcfe4d5b9f2decf3883b4f3"
+      }
+    },
+    {
+      "id": "T13",
+      "fixture": {
+        "checks.mjs": "d20d2d25b8570deca23ebcc4ab46e2771ceebfc78f5ad9aa2f980f3c4b8a63fb",
+        "reference/src/main.ts": "ea80ac2a7d06e7de11f5e5ac4a3d381c862f9a06398e1bbda8569e6a064dc14e",
+        "starter/src/main.ts": "b9fbd64fe5fb42527367b12fc61c1761896ffd9584f9f1bb3cf60d90999f88e2",
+        "task.json": "73b979c4eb8cfe5953e74ebad0671ccc5f8bc478681f1a6935bff6ab13d6e251"
+      }
+    },
+    {
+      "id": "T14",
+      "fixture": {
+        "checks.mjs": "92063ad2cc74a5866ad7813d720e74b136952ae1762d004957e02c7b08efc612",
+        "reference/src/main.ts": "2de97b6676b132e090393096d74db399792080fe24c57fe856cb80ee553bcd63",
+        "starter/src/main.ts": "3a1eadb1fcd9f07ab8e54ee9e449bfa48de0bed929938d784fe1ed8a85160d57",
+        "task.json": "be23a6294b7a51b3c91fb593a3151ec8d9896fd91caf0697364a7ce3fb0847d0"
+      }
+    },
+    {
+      "id": "T15",
+      "fixture": {
+        "checks.mjs": "c7a92ad8ce6de4172b283cf6003d31248af685442862f2d033270fd421dc6185",
+        "reference/src/main.ts": "39d1ce3bc5b4460968ee2290f7df2396c96105bdacc3088fb6adf0cd6d7eef04",
+        "starter/src/main.ts": "0048873e57eb781c31224424a73b497622c85005608f7727339f9ddee8744e78",
+        "task.json": "eedde61f955570013e1d9d87f7b4a118aa913af59b8bec17a1ab9527d9c5e33c"
+      }
+    }
+  ],
+  "schedule": [
+    {
+      "task": "T01",
+      "trial": 1,
+      "arm": "baseline",
+      "promptHash": "2db2fb873c332b6ddff9b09021b29906c1b99cccaa116205b5b74c5a2c361629"
+    },
+    {
+      "task": "T01",
+      "trial": 1,
+      "arm": "alr-v2",
+      "promptHash": "f814abddf5481032ba078b3b996ad1e1002c1c08b6c53d68526d93d9fd1b6a95"
+    },
+    {
+      "task": "T02",
+      "trial": 1,
+      "arm": "baseline",
+      "promptHash": "bdbab08e432ad360079de467324af50b9969ac804cf6f4856e9f83a9228c6b59"
+    },
+    {
+      "task": "T02",
+      "trial": 1,
+      "arm": "alr-v2",
+      "promptHash": "626e40e778343f4d45fd2bdd79ae6e9bcc793f0d2be7620fce4d42d321c1320c"
+    },
+    {
+      "task": "T03",
+      "trial": 1,
+      "arm": "alr-v2",
+      "promptHash": "577c2938941d436d290378d3dd8e5d825f2bf3420d2d2d2cf820fe8efae195c8"
+    },
+    {
+      "task": "T03",
+      "trial": 1,
+      "arm": "baseline",
+      "promptHash": "1404375b933d4ef83f6b35e70b68ca02f5043a39b54dc30042c07ef4b97eff21"
+    },
+    {
+      "task": "T04",
+      "trial": 1,
+      "arm": "baseline",
+      "promptHash": "e5267f56879b43510e8c15b9eeedd674a86fd6e5a0879b550010986363327c11"
+    },
+    {
+      "task": "T04",
+      "trial": 1,
+      "arm": "alr-v2",
+      "promptHash": "742bf658f8f92cc0618fe0267dd3b2b14e988cc1b8553b6777b56416bc280e61"
+    },
+    {
+      "task": "T05",
+      "trial": 1,
+      "arm": "baseline",
+      "promptHash": "ed07cd6fcd96cdeeccb1ba58f6ad9790de2d0b5d1fe5db5ddc4d11c3b6e46e04"
+    },
+    {
+      "task": "T05",
+      "trial": 1,
+      "arm": "alr-v2",
+      "promptHash": "589abed0cbc8703d75c0e3d855669fccc780c4f351f9a1a45698b69231c78436"
+    },
+    {
+      "task": "T06",
+      "trial": 1,
+      "arm": "baseline",
+      "promptHash": "226c024fce13359532b503307ddd7db6ea35d36c6ad9930205c0876731d2c245"
+    },
+    {
+      "task": "T06",
+      "trial": 1,
+      "arm": "alr-v2",
+      "promptHash": "3311f9aabce0b8c94932c53a9955a429fcb1d4e852ccf13fdf69d168f7b0e833"
+    },
+    {
+      "task": "T07",
+      "trial": 1,
+      "arm": "baseline",
+      "promptHash": "a9ff3efabbcdcf3d385ecd86587976975f031d419a5b0a802db1e2bb5c8487fd"
+    },
+    {
+      "task": "T07",
+      "trial": 1,
+      "arm": "alr-v2",
+      "promptHash": "a4229c1535dea29f1df5145b1af0e0456f96b44b9507f9cc9428ce4dad94cbed"
+    },
+    {
+      "task": "T08",
+      "trial": 1,
+      "arm": "baseline",
+      "promptHash": "df48e735385f640f635941949c434dd78a019354046c2b5dc6cc03672d6bb407"
+    },
+    {
+      "task": "T08",
+      "trial": 1,
+      "arm": "alr-v2",
+      "promptHash": "919b25c2a48a615d0abc7bfc7cd6eeecdb3b493a9b86933fd350b99540ceddaa"
+    },
+    {
+      "task": "T09",
+      "trial": 1,
+      "arm": "alr-v2",
+      "promptHash": "8142158d171ebdbbdafc159792606d02f65080b151fc1a2e67783552494abe65"
+    },
+    {
+      "task": "T09",
+      "trial": 1,
+      "arm": "baseline",
+      "promptHash": "5487dd10f7f274bfe0c538ba47c32f3fd3c3f415f1e72efebafcee65dc3da93d"
+    },
+    {
+      "task": "T10",
+      "trial": 1,
+      "arm": "alr-v2",
+      "promptHash": "2b2c35e616d047ebffb346ae599b8d0f577a60e2719ab694839100875b668db4"
+    },
+    {
+      "task": "T10",
+      "trial": 1,
+      "arm": "baseline",
+      "promptHash": "74ca6f630b87eb05d89c254c4cb9397eff414a58bc011ce85da899e978a0ed20"
+    },
+    {
+      "task": "T11",
+      "trial": 1,
+      "arm": "alr-v2",
+      "promptHash": "a07d4d105fe99efafbfcd21e48324752eecbaed6cc849165f1fb520c4c259fcf"
+    },
+    {
+      "task": "T11",
+      "trial": 1,
+      "arm": "baseline",
+      "promptHash": "bcdb0692afc540f77e3bc55e376dc81baf6c4dbb52fc239e505c47fa67f5c682"
+    },
+    {
+      "task": "T12",
+      "trial": 1,
+      "arm": "baseline",
+      "promptHash": "e4c9287c7064cea32eeef43e5d11930d8650bc492d99225fc603e5136036e78f"
+    },
+    {
+      "task": "T12",
+      "trial": 1,
+      "arm": "alr-v2",
+      "promptHash": "c96eaec607f3c5092b23d146e3add70f28e597416cd4c92da9107fa8854baf03"
+    },
+    {
+      "task": "T13",
+      "trial": 1,
+      "arm": "alr-v2",
+      "promptHash": "fec78d895d350106c75b1bd6fa564b8355064de76596cdf0a520b88576f6834f"
+    },
+    {
+      "task": "T13",
+      "trial": 1,
+      "arm": "baseline",
+      "promptHash": "2ac71373d620eb9595819758380fe5bcd8e6f568cfb99db5bdfc1fc0e5d92bb9"
+    },
+    {
+      "task": "T14",
+      "trial": 1,
+      "arm": "alr-v2",
+      "promptHash": "9cfef3afd7ad110327fa507bacb4eb6e1b9f74ca20c5ce5cba3f6c055b038c19"
+    },
+    {
+      "task": "T14",
+      "trial": 1,
+      "arm": "baseline",
+      "promptHash": "3cbf6171d9922f251b59df4e2b897de60ddd1d1075744be86a527fdc7923a3d8"
+    },
+    {
+      "task": "T15",
+      "trial": 1,
+      "arm": "alr-v2",
+      "promptHash": "83ee8bec5ddf92352460c132c3412ef20239e77c88a000a83e3111f5a6e004c1"
+    },
+    {
+      "task": "T15",
+      "trial": 1,
+      "arm": "baseline",
+      "promptHash": "228495d4085cc89e49bd4b0f0195ce9e15a977978c30d0e58a90b4fd903bda8c"
+    }
+  ],
+  "node": "v22.16.0",
+  "platform": "linux",
+  "live": false,
+  "profileHash": null,
+  "limits": "wall-clock timeout only; provider token/cost caps not enforced by runner"
+}

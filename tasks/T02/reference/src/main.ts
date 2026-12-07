@@ -1,0 +1,1 @@
+export function paginate<T>(xs:T[],page:number,size:number){if(!Number.isInteger(page)||!Number.isInteger(size)||page<1||size<1)throw new RangeError('invalid');return xs.slice((page-1)*size,page*size)}

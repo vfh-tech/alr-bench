@@ -1,0 +1,15 @@
+{
+  "id": "T08",
+  "title": "Concurrent inventory reservation",
+  "difficulty": "hard",
+  "smoke": true,
+  "prompt": "Fix Inventory.reserve: concurrent async requests cannot oversell; positive integer qty only (invalid throws RangeError); insufficient stock returns false. Preserve public stock and async API. In-memory concurrency, no live DB.",
+  "files": [
+    "src/main.ts"
+  ],
+  "criteria": [
+    "concurrent oversell",
+    "invalid quantities",
+    "sequential behavior"
+  ]
+}

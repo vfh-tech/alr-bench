@@ -1,0 +1,15 @@
+{
+  "id": "T10",
+  "title": "Event listener lifecycle",
+  "difficulty": "hard",
+  "smoke": false,
+  "prompt": "Fix subscribe: add a listener and return idempotent cleanup that removes exactly that listener. Multiple subscribers must remain independent. Keep EventEmitter API.",
+  "files": [
+    "src/main.ts"
+  ],
+  "criteria": [
+    "cleanup",
+    "independent duplicate callback",
+    "event delivery"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "T15",
+  "title": "Evidence revision invalidation",
+  "difficulty": "hard",
+  "smoke": false,
+  "prompt": "Fix validEvidence: evidence is valid only if each recorded dependency revision matches current revisions exactly and every dependency exists. Return false for evidence with no dependencies. Do not mutate.",
+  "files": [
+    "src/main.ts"
+  ],
+  "criteria": [
+    "changed dependency",
+    "missing dependency",
+    "fresh and unrelated"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "T06",
+  "title": "Authorization fail closed",
+  "difficulty": "hard",
+  "smoke": false,
+  "prompt": "Fix canAccess: authenticated active users only; owner can read own record, admin can read any record in their own tenant, never cross tenant. Unknown roles denied. Keep API.",
+  "files": [
+    "src/main.ts"
+  ],
+  "criteria": [
+    "cross tenant",
+    "inactive and unknown",
+    "allowed"
+  ]
+}

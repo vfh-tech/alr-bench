@@ -1,0 +1,15 @@
+{
+  "id": "T04",
+  "title": "Runtime validation at typed boundary",
+  "difficulty": "medium",
+  "smoke": false,
+  "prompt": "Fix parseUser to accept only object values with a nonempty trimmed string name and integer age from 0 through 130; return {name:trimmed,age}; reject invalid input with TypeError. Keep input unknown.",
+  "files": [
+    "src/main.ts"
+  ],
+  "criteria": [
+    "valid normalization",
+    "invalid shapes",
+    "valid upper bound"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "T14",
+  "title": "Safe patch rollback",
+  "difficulty": "hard",
+  "smoke": false,
+  "prompt": "Fix rollback: for each agent change {key,before,after}, restore before only if current value still equals after. If current value differs, preserve user change and report key in conflicts. Return {state,conflicts}; never mutate input. undefined before means delete key.",
+  "files": [
+    "src/main.ts"
+  ],
+  "criteria": [
+    "preserve user edit",
+    "agent rollback"
+  ]
+}

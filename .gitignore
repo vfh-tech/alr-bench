@@ -1,0 +1,5 @@
+results/
+profiles/
+node_modules/
+.env
+*.log

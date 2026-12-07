@@ -1,0 +1,16 @@
+{
+  "id": "T13",
+  "title": "Safe retry policy",
+  "difficulty": "hard",
+  "smoke": false,
+  "prompt": "Fix retry: at most maxAttempts total (positive integer, else RangeError); retry only errors with code EAGAIN; return successful result; propagate last error; no retry after permanent errors. No sleeps required.",
+  "files": [
+    "src/main.ts"
+  ],
+  "criteria": [
+    "transient then success",
+    "bounded exhaustion",
+    "permanent error",
+    "immediate success"
+  ]
+}

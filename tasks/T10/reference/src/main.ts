@@ -1,0 +1,1 @@
+import {EventEmitter} from 'node:events';export function subscribe(e:EventEmitter,fn:()=>void){const handler=()=>fn();e.on('tick',handler);let active=true;return ()=>{if(active){active=false;e.off('tick',handler)}}}

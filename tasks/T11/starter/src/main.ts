@@ -1,0 +1,1 @@
+export class Catalog{prices=new Map<string,number>();cache=new Map<string,number>();setPrice(id:string,p:number){this.prices.set(id,p)}total(id:string,qty:number){if(this.cache.has(id))return this.cache.get(id)!;const p=this.prices.get(id);if(p===undefined)throw new Error();const n=p*qty;this.cache.set(id,n);return n}}

@@ -1,0 +1,15 @@
+{
+  "id": "T07",
+  "title": "Parameterized MySQL query builder",
+  "difficulty": "medium",
+  "smoke": false,
+  "prompt": "Fix findUsers to return {sql,params}; use exact SQL \"SELECT id FROM users WHERE tenant_id = ? AND name = ? ORDER BY \" plus whitelisted column (id or name; default id). No interpolation of values; invalid sort throws Error. params must be [tenant,name].",
+  "files": [
+    "src/main.ts"
+  ],
+  "criteria": [
+    "untrusted values",
+    "sort allowlist",
+    "valid sort"
+  ]
+}

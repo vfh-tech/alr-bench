@@ -1,0 +1,1 @@
+export class Inventory{stock:number;constructor(stock:number){this.stock=stock}async reserve(qty:number){if(!Number.isInteger(qty)||qty<=0)throw new RangeError();if(this.stock<qty)return false;this.stock-=qty;return true}}

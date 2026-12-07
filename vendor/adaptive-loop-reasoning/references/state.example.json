@@ -1,0 +1,101 @@
+{
+  "task": {
+    "goal": "Prevent overselling in inventory service",
+    "constraints": [
+      "Preserve authorization and user edits"
+    ],
+    "criteria": [
+      {
+        "id": "C1",
+        "description": "Concurrent purchase cannot oversell",
+        "required": true,
+        "status": "FAIL",
+        "evidence_ids": [
+          "E1"
+        ],
+        "candidate_revision": "candidate-1"
+      }
+    ]
+  },
+  "control": {
+    "mode": "standard",
+    "attempts": 1,
+    "cap": 2,
+    "status": "RUNNING",
+    "stop_reason": null
+  },
+  "global": {
+    "facts": [
+      {
+        "id": "F1",
+        "statement": "The first candidate fails the concurrency test",
+        "evidence_ids": [
+          "E1"
+        ],
+        "freshness": "current"
+      }
+    ],
+    "decisions": [],
+    "invariants": [],
+    "accepted_candidate": null
+  },
+  "local": {
+    "active_candidate": "candidate-1",
+    "proposed_delta": "Scope next revision to atomic stock update",
+    "hypothesis": "Non-atomic update permits race",
+    "issues": [
+      {
+        "id": "I1",
+        "description": "Concurrent purchase may oversell",
+        "material": true,
+        "status": "open",
+        "criterion_ids": [
+          "C1"
+        ]
+      }
+    ],
+    "recent_passes": [
+      {
+        "pass": 1,
+        "gate": "HOLD",
+        "summary": "Illustrative failed concurrency check",
+        "evidence_ids": [
+          "E1"
+        ]
+      }
+    ],
+    "next_action": "Inspect transaction boundaries and test atomic update"
+  },
+  "evidence": [
+    {
+      "id": "E1",
+      "observation": "Hypothetical concurrency test fails",
+      "source": "tests/inventory.concurrent.test.ts",
+      "source_revision": "example-rev-1",
+      "candidate_revision": "candidate-1",
+      "method": "illustrative test output; not actually executed",
+      "freshness": "current"
+    }
+  ],
+  "relevance_index": [
+    {
+      "id": "R1",
+      "source": "src/inventory/service.ts",
+      "locator": "purchase",
+      "revision": "example-rev-1",
+      "criterion_ids": [
+        "C1"
+      ],
+      "issue_ids": [
+        "I1"
+      ],
+      "dependency_ids": [],
+      "freshness": "current"
+    }
+  ],
+  "workspace": {
+    "actual_candidate": "candidate-1",
+    "alignment": "tentative",
+    "checkpoint_ref": null
+  }
+}

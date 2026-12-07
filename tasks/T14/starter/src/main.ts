@@ -1,0 +1,1 @@
+type Change={key:string;before:string|undefined;after:string|undefined};export function rollback(state:Record<string,string>,changes:Change[]){const out={...state};for(const c of changes){if(c.before===undefined)delete out[c.key];else out[c.key]=c.before}return {state:out,conflicts:[] as string[]}}

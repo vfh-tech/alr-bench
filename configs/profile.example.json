@@ -1,0 +1,16 @@
+{
+  "attestClean": false,
+  "env": {
+    "HOME": "/absolute/path/to/dedicated-benchmark-home",
+    "XDG_CONFIG_HOME": "/absolute/path/to/dedicated-benchmark-home/.config",
+    "XDG_DATA_HOME": "/absolute/path/to/dedicated-benchmark-home/.local/share",
+    "XDG_CACHE_HOME": "/absolute/path/to/dedicated-benchmark-home/.cache"
+  },
+  "inheritEnv": [],
+  "extraArgs": {
+    "claude-code": ["--allowedTools", "Read,Edit,Write"],
+    "opencode": [],
+    "omp": [],
+    "antigravity": []
+  }
+}

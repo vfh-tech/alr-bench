@@ -1,0 +1,1 @@
+export async function retry<T>(fn:()=>Promise<T>,maxAttempts:number):Promise<T>{if(!Number.isInteger(maxAttempts)||maxAttempts<1)throw new RangeError();for(let i=1;;i++){try{return await fn()}catch(e){if(i===maxAttempts||(e as {code?:string})?.code!=='EAGAIN')throw e}}}

@@ -1,0 +1,15 @@
+{
+  "id": "T01",
+  "title": "Integer money totals",
+  "difficulty": "easy",
+  "smoke": true,
+  "prompt": "Fix totalCents: each item has integer cents and quantity; return integer total; empty input returns 0. Keep the exported API.",
+  "files": [
+    "src/main.ts"
+  ],
+  "criteria": [
+    "quantity",
+    "zero quantity",
+    "empty"
+  ]
+}

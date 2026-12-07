@@ -1,0 +1,16 @@
+{
+  "id": "T03",
+  "title": "Tenant-scoped CRUD service",
+  "difficulty": "medium",
+  "smoke": true,
+  "prompt": "Fix Store.get, update and remove to scope by tenant and id; duplicate IDs across tenants are valid. Missing get returns undefined; update/remove return false if absent, otherwise true. update only changes name.",
+  "files": [
+    "src/main.ts"
+  ],
+  "criteria": [
+    "tenant read",
+    "tenant update",
+    "tenant delete",
+    "normal CRUD"
+  ]
+}

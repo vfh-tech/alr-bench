@@ -1,0 +1,1 @@
+export class Ledger{balance=0;receipts=new Map<string,{id:string;cents:number}>();async post(id:string,cents:number){if(!Number.isInteger(cents)||cents<=0)throw new Error();const old=this.receipts.get(id);if(old){if(old.cents!==cents)throw new Error();return {...old}}const r={id,cents};this.receipts.set(id,r);this.balance+=cents;return {...r}}}

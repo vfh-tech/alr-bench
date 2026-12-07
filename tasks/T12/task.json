@@ -1,0 +1,16 @@
+{
+  "id": "T12",
+  "title": "Idempotent payment posting",
+  "difficulty": "hard",
+  "smoke": false,
+  "prompt": "Fix Ledger.post: concurrent requests with same id and cents post once and return original receipt; same id different cents rejects Error; cents must be positive integer; balance reflects unique successful postings only.",
+  "files": [
+    "src/main.ts"
+  ],
+  "criteria": [
+    "concurrent duplicate",
+    "conflicting replay",
+    "invalid amount",
+    "unique payments"
+  ]
+}

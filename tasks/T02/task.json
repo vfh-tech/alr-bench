@@ -1,0 +1,16 @@
+{
+  "id": "T02",
+  "title": "Pagination boundaries",
+  "difficulty": "easy",
+  "smoke": true,
+  "prompt": "Fix paginate: one-based pages, invalid page or size (nonpositive or noninteger) throw RangeError; empty or beyond end yields empty array. Preserve input.",
+  "files": [
+    "src/main.ts"
+  ],
+  "criteria": [
+    "first page",
+    "last page",
+    "invalid",
+    "no mutation"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "groups": [
+    {
+      "arm": "baseline",
+      "attempted": 15,
+      "infraErrors": 0,
+      "success": 15,
+      "successRate": 1,
+      "checkPassRate": 1,
+      "regressionRate": 0,
+      "securityViolationRate": 0,
+      "falseCompletionRate": 0,
+      "avgDurationMs": 1.1333333333333333,
+      "avgReportedTokens": null,
+      "tokenCoverage": 0,
+      "costPerSuccess": null,
+      "costCoverage": 0
+    },
+    {
+      "arm": "alr-v2",
+      "attempted": 15,
+      "infraErrors": 0,
+      "success": 15,
+      "successRate": 1,
+      "checkPassRate": 1,
+      "regressionRate": 0,
+      "securityViolationRate": 0,
+      "falseCompletionRate": 0,
+      "avgDurationMs": 1.0666666666666667,
+      "avgReportedTokens": null,
+      "tokenCoverage": 0,
+      "costPerSuccess": null,
+      "costCoverage": 0
+    }
+  ],
+  "paired": {
+    "count": 15,
+    "excluded": 0,
+    "both": 15,
+    "neither": 0,
+    "alrOnly": 0,
+    "baselineOnly": 0,
+    "delta": 0,
+    "taskWeightedDelta": 0,
+    "taskClusterBootstrap95": [
+      0,
+      0
+    ],
+    "taskClusters": 15,
+    "mcnemarExploratoryP": 1
+  },
+  "warning": "Mock runs are harness validation only. Small/related task sets are not general model benchmarks. Missing usage stays null."
+}

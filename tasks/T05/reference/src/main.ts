@@ -1,0 +1,1 @@
+export function pendingMigrations(all:number[],applied:number[]){const ids=new Set(all);if(applied.some(x=>!ids.has(x)))throw new Error('unknown applied');return [...ids].filter(x=>!applied.includes(x)).sort((a,b)=>a-b)}

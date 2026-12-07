@@ -1,0 +1,1 @@
+export function findUsers(tenant:string,name:string,sort='id'){if(!['id','name'].includes(sort))throw new Error('invalid sort');return {sql:'SELECT id FROM users WHERE tenant_id = ? AND name = ? ORDER BY '+sort,params:[tenant,name]}}
